@@ -2,23 +2,15 @@
 
 Hi, welcome to my GitHub profile! 👋
 
+## About me
+
+I've been programming since I was 14, so I've gained a lot of experience before AI became a thing, which means I am very qualified in reading, understanding, and improving AI-generated code.
+
 ## 🔭 I’m currently working on
 
-### - [Log Viewer](https://github.com/4A6F6F6E61/log_viewer)
+### - [Lego App](https://github.com/4A6F6F6E61/lego_app)
 
-A log file viewer for Windows, MaxOS (coming Soon) and Linux made with [Flutter](https://flutter.dev/).
-
-### - [Weather App](https://github.com/4A6F6F6E61/weather_app)
-
-A simple Weather App for Android and iOS made with [Flutter](https://flutter.dev/).
-
-### - [Browser Profile Manager](https://github.com/4A6F6F6E61/profile)
-
-A Browsermanager for Windows, MaxOS (coming Soon) and Linux made with [Flutter](https://flutter.dev/).
-
-## 🌱 I’m currently learning
-
-- [Rust](https://www.rust-lang.org/)
+A Lego collection management App for mobile and desktop made with [Flutter](https://flutter.dev/).
 
 ## Skills
 
@@ -30,17 +22,17 @@ A Browsermanager for Windows, MaxOS (coming Soon) and Linux made with [Flutter](
 - Next
 - Java
 - C
+- C#
+- C++
 - Dart
-- ChakraUI
 - PHP
 - Python
+- Rust
 
 ## I have some knowledge in
 
 - Angular
 - Go
-- Rust
-- C#, C++
 - Laravel
 - Tailwind
 - Haskell
